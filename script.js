@@ -13,4 +13,4 @@ function validate() {
     return true;
 }
 
-module.exports = greet;
+module.exports = greet;"// validation improved" 
